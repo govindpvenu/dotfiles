@@ -7,23 +7,116 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "minimap": {
+    "show": "auto"
+  },
+  "git_panel": {
+    "dock": "left",
+    "show_count_badge": true,
+    "entry_primary_click_action": "file_diff",
+    "diff_stats": true,
+    "folder_indicator": "both",
+    "file_icons": true,
+    "tree_view": true,
+    "collapse_untracked_diff": false,
+    "group_by": "staging",
+    "status_style": "label_color"
+  },
+  "outline_panel": {
+    "folder_indicator": "both",
+    "button": true
+  },
+  "close_panel_on_toggle": false,
+  "window_decorations": "client",
+  "focus_follows_mouse": {
+    "enabled": true
+  },
+  "bottom_dock_layout": "contained",
+  "tabs": {
+    "show_diagnostics": "all",
+    "close_position": "right",
+    "file_icons": true,
+    "git_status": true
+  },
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+    "show": true
+  },
+  "title_bar": {
+    "open_menus_on_hover": false,
+    "button_layout": "platform_default",
+    "show_menus": false,
+    "show_branch_name": true,
+    "show_branch_status_icon": true,
+    "show": "always"
+  },
+  "diagnostics": {
+    "button": true
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "line_endings_button": false
+  },
+  "cursor_shape": "bar",
+  "cursor_animation": {
+    "enabled": true
+  },
+  "buffer_font_family": "FiraCode Nerd Font",
+  "icon_theme": "Material Icon Theme",
+  "suggest_extensions": false,
+  "reveal_if_open": false,
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "hide_hidden": false,
+    "hide_root": true,
+    "indent_guides": {
+      "show": "always"
+    },
+    "git_status_indicator": true,
+    "diagnostic_badges": true,
+    "dock": "left"
+  },
+  "agent": {
+    "notify_when_agent_waiting": "all_screens",
+    "play_sound_when_agent_done": "always",
+    "flexible": true,
+    "tool_permissions": {
+      "default": "allow",
+      "tools": {}
+    },
+    "dock": "right",
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git": {
+    "date_format": "locale"
+  },
+  "proxy": "",
   "telemetry": {
-    "metrics": false,
-    "diagnostics": false
+    "diagnostics": true,
+    "metrics": true,
+    "anthropic_retention": false
   },
   "ui_font_size": 16,
-  "buffer_font_size": 16,
-  "icon_theme": "Material Icon Theme",
+  "buffer_font_size": 15,
   "theme": {
     "mode": "system",
     "light": "Catppuccin Latte",
-    "dark": "Catppuccin Mocha"
+    "dark": "Catppuccin Mocha",
   },
-
-  "auto_install_extensions": {
-    "html": true,
-    "catppuccin": true,
-    "material-icon-theme": true,
-    "fish": true
-  }
+    "terminal": {
+      "toolbar": {
+         "breadcrumbs": false
+      },
+      "bell": "system",
+      "cursor_shape": "block",
+      "font_family": "FiraCode Nerd Font Mono",
+      "show_count_badge": true,
+      "starts_open": false,
+      "button": true,
+      "shell": "system"
+    }
 }
